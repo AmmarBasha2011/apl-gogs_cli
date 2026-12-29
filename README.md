@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة gogs_cli للغة APL
 
 مكتبة gogs_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gogs_cli`.
